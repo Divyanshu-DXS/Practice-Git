@@ -1,3 +1,4 @@
 Entering text to check how git pull works ?
 These changes are now made on the local machine, the remote repo also has changes made remotely. 
 Lets see how this works out ? 
+These are new changes, onm remote repo. will also add more changes to local repo differently to test.

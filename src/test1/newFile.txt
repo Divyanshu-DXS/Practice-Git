@@ -1,1 +1,2 @@
 Entering text to check how git pull works ?
+These are new changes, onm remote repo. will also add more changes to local repo differently to test. 

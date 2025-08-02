@@ -4,5 +4,7 @@ public class Addition{
 	int b= 5; 
 	System.out.println("Adding a&b: "+(a+b));
 	System.out.println("Adding change from Main branch");
+	System.out.println("Adding change from feature branch");
+	# Resolved merge conflict keeping both changes
 	}
 }

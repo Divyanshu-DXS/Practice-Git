@@ -1,2 +1,19 @@
 Hello this is the new REBASE testing branch
-Another change to the new rebase branch
+
+Rebase helps manage a merge where the main branch migh have moved ahead with some changes and the feature branch has changes of its own. 
+
+In this attempt	I made a feature branch 'feature-rebase-test' off the main branch.
+Then to that branch I added this text file with some data in it. 
+Added it to staging and commited the changes 
+
+Later i switched back to the main branch and made some more changes, creating a new text file and added and commited them as well. 
+
+Now at this time, the main branch had moved ahead from the feature branch. 
+Also feature branch in itself had some distrinct changes of its own. 
+
+finally i checked out to the feature branch and rebased it with main. 
+
+in this process the head initally pointed to the main branch changes and then added them, following which all the commits made made on the feature branch were added. 
+
+which can thus be verified from the log of the commits as well. 
+

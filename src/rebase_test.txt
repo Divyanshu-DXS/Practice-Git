@@ -1,1 +1,2 @@
 Hello this is the new REBASE testing branch
+Another change to the new rebase branch

@@ -17,3 +17,5 @@ in this process the head initally pointed to the main branch changes and then ad
 
 which can thus be verified from the log of the commits as well. 
 
+>>>>>> This is new line added, we will be testing interactice rebase from hereon now
+

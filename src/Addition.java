@@ -6,5 +6,6 @@ public class Addition{
 	System.out.println("Adding change from Main branch");
 	System.out.println("Adding change from feature branch");
 	# Resolved merge conflict keeping both changes
-	}
+	System.out.println("This is the Addition class");	
+}
 }

@@ -1,0 +1,1 @@
+New text file to test Interactive rebase
